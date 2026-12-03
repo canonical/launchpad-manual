@@ -29,7 +29,7 @@ Glossary
 
 - **Builder:** A machine in Launchpad's build farm that runs build jobs. Launchpad assigns jobs to available builders and collects the resulting files.
 
-- **Charm:** A software operator that Juju uses to deploy, configure, and manage applications. Launchpad builds charms from source code and can publish them to Charmhub.
+- **Charm:** A software operator that Juju uses to deploy, configure, and manage applications. Launchpad builds charms from source code and can publish them to `Charmhub <https://charmhub.io/>`_.
 
 - **Code import:** A Launchpad feature that copies a repository hosted elsewhere and keeps the copy up to date. It lets you use the code with Launchpad's bug tracking and build features. See :ref:`code-imports` for more details.
 
