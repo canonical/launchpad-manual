@@ -23,7 +23,7 @@ Glossary
 
 - **Bugtask:** A bug tracked in Launchpad can appear in different projects and releases of a project, enabling different teams to work together on solving that bug. We call each appearance of a bug in each different context a bugtask. A bugtask has associated with it an assignee, an importance and a status. It can be targeted to a project or distribution milestone.
 
-- **Build:** A job that turns source code into a software package or image. Launchpad runs these jobs on its build farm and tracks their results.
+- **Build:** A job that turns source code into a software package or image. Launchpad runs these jobs on its `build farm <https://launchpad.net/builders`_ and tracks their results.
 
 - **Build score:** A number that Launchpad assigns to a build job to set its priority in the build queue. Launchpad calculates the score from factors such as the target pocket and archive. The higher the score, the sooner Launchpad sends the build to a builder. See :ref:`prioritising-builds` for more details.
 
