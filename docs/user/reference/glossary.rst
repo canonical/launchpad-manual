@@ -13,7 +13,7 @@ Glossary
 
 - **Archive:** A collection of software packages that Launchpad manages. Ubuntu's primary archive is one example. It provides the packages for Ubuntu installations.
 
-- **Branch:** A separate line of development where you can change code without affecting the project's main line. In Git, a branch lives inside a repository. In Bazaar, which Launchpad no longer hosts, each branch was hosted and cloned on its own. See :ref:`hosting-git-repositories` for more details.
+- **Branch:** A separate line of development where you can change code without affecting the project's main line. In Git, a branch lives inside a repository. See :ref:`hosting-git-repositories` for more details.
 
 - **Bug heat:** A score that tells you the significance of a bug. It's calculated from the security level of a bug and the amount of attention it's getting from users.
 
@@ -23,7 +23,7 @@ Glossary
 
 - **Bugtask:** A bug tracked in Launchpad can appear in different projects and releases of a project, enabling different teams to work together on solving that bug. We call each appearance of a bug in each different context a bugtask. A bugtask has associated with it an assignee, an importance and a status. It can be targeted to a project or distribution milestone.
 
-- **Build:** A job that turns source code into a software package or image. Launchpad runs these jobs on its `build farm <https://launchpad.net/builders`_ and tracks their results.
+- **Build:** A job that turns source code into a software package or image. Launchpad runs these jobs on its `build farm <https://launchpad.net/builders>`_ and tracks their results.
 
 - **Build score:** A number that Launchpad assigns to a build job to set its priority in the build queue. Launchpad calculates the score from factors such as the target pocket and archive. The higher the score, the sooner Launchpad sends the build to a builder. See :ref:`prioritising-builds` for more details.
 
@@ -56,8 +56,6 @@ Glossary
 - **launchpadlib:** A Python client library that talks to the Launchpad web service. Developers and maintainers use it to write scripts that automate Launchpad tasks, such as looking up bugs, instead of clicking through the website. See :ref:`the launchpadlib explanation <launchpadlib>` for more details.
 
 - **Launchpad web service:** This is Launchpad's API which lets users and applications read and change Launchpad data without visiting the website. See :ref:`the web service explanation <launchpad-web-service>` for more details.
-
-- **Loggerhead:** A web-based source code browser that Launchpad used to show files and revision history in Bazaar branches. It let users browse code without downloading it. Launchpad no longer uses it. See :doc:`the Loggerhead reference <loggerhead>` for more details.
 
 - **Malone:** A unified bug tracker managed by Launchpad designed to ease collaboration between upstream and downstream projects registered with Launchpad. For example, a bug fix found by downstream can easily be viewed and integrated by upstream.
 
@@ -102,6 +100,8 @@ Glossary
 - **Rock:** An OCI image based on an Ubuntu Long Term Support (LTS) release. Launchpad builds rocks from source code.
 
 - **Rosetta:** A web-interface translation tool managed by Launchpad.
+
+- **Series:** Series are major lines of development that usually result in one or more releases. For example: Firefox 3 and Firefox 2. In Launchpad, they can have independent translations, bug reports, code and more. In a distribution, such as Ubuntu, it would be releases such as Jaunty, Intrepid, Hardy and so on.
 
 - **Snap:** A software package that bundles an application with its dependencies for use across Linux distributions. Launchpad builds snaps from source code and can publish them to the Snap Store.
 
