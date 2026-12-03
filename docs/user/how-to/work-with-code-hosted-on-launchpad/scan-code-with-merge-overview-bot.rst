@@ -29,7 +29,7 @@ Visit `Mobot's homepage <https://ai-bot.edge.launchpad.net>`_.
 
 If you were previously signed in to Launchpad, there will be a green checkmark
 next to the :guilabel:`Sign in with Launchpad` step.
-If not, sign in to Launchpad first the navigate back to Mobot's homepage.
+If not, sign in to Launchpad first, then navigate back to Mobot's homepage.
 
 Next, go to :guilabel:`Settings` and select :guilabel:`Connect OpenRouter`.
 Sign in to your OpenRouter account, fill in the required API key details, and
