@@ -30,7 +30,8 @@ If the instructions for your operating system are not here, see
 :ref:`get in touch to request them <get-help>`.
 If you know how to do this, please add the instructions to this page.
 
-Launchpad supports RSA, ECDSA and ED25519 key types.
+Launchpad supports RSA, ECDSA and ED25519 key types, but we recommend using
+RSA 4096 or ECDSA P-384 keys.
 
 .. tab-set::
 
@@ -44,24 +45,27 @@ Launchpad supports RSA, ECDSA and ED25519 key types.
 
       -   Once OpenSSH is installed, stay in the terminal and type::
 
-              ssh-keygen -a 100 -t ed25519
+              ssh-keygen -a 100 -t rsa -b 4096
+
+          To create an ECDSA P-384 key instead, use
+          ``ssh-keygen -a 100 -t ecdsa -b 384``.
 
       -   When prompted, press Enter to accept the default
           file name for your key.
 
       -   Next, enter then confirm a password to protect your SSH key. 
-          Your key pair is stored in ``~/.ssh/`` as ``id_ed25519.pub``
-          (public key) and ``id_ed25519`` (private key).
+          Your key pair is stored in ``~/.ssh/`` as ``id_rsa.pub``
+          (public key) and ``id_rsa`` (private key).
 
       Now you need to upload the public portion of your SSH key to Launchpad.
-      Output the contents of ``id_ed25519.pub`` using the ``cat`` command and 
+      Output the contents of ``id_rsa.pub`` using the ``cat`` command and 
       copy the public key from the terminal::
         
-        cat ~/.ssh/id_ed25519.pub
+        cat ~/.ssh/id_rsa.pub
 
       .. note::
           If you created the id file in a location other than ``~/.ssh`` you may 
-          need to run ``ssh-add`` with the correct file path, i.e., ``ssh-add /path/to/file/id_ed25519_newfile``, 
+          need to run ``ssh-add`` with the correct file path, i.e., ``ssh-add /path/to/file/id_rsa_newfile``, 
           so that the SSH agent can locate it.
 
 
@@ -70,7 +74,10 @@ Launchpad supports RSA, ECDSA and ED25519 key types.
 
       -   Download the PuTTY Key Generator from here: `http://www.chiark.greenend.org.uk/\~sgtatham/putty/download.html <http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html>`_
 
-      -   Run puttygen.exe and click the generate button.
+      -   Run puttygen.exe. Under "Parameters", select "RSA" as the key
+          type and set the number of bits to 4096.
+
+      -   Click the generate button.
           PuTTYgen will ask you to move your mouse around in the
           blank area to generate entropy.
 
@@ -114,7 +121,7 @@ Registering the key with Launchpad
 
 -   If you are using Windows/PuTTY/PuTTYgen, open your public key in a
     text editor and copy its contents to the clipboard. The public key file
-    has the extension ``.pub`` (for example: ``id_ed25519.pub``).
+    has the extension ``.pub`` (for example: ``id_rsa.pub``).
 
 -   Visit your `SSH keys page <https://launchpad.net/~/+editsshkeys>`_.
 
@@ -131,13 +138,13 @@ for flexibility when copying or revoking keys.
 To do this:
 
 
-#.  Generate a key to a non-default name, perhaps ``id_ed25519_launchpad``.
+#.  Generate a key to a non-default name, perhaps ``id_rsa_launchpad``.
 #.  Upload that key to Launchpad, as described above.
 #.  Configure your SSH client to use this key. With OpenSSH,
     add these lines to your ``~/.ssh/config`` file::
 
         Host git.launchpad.net
-         IdentityFile  /home/me/.ssh/id_ed25519_launchpad
+         IdentityFile  /home/me/.ssh/id_rsa_launchpad
          User launchpad-username
 
 .. note::
