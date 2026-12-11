@@ -27,7 +27,7 @@ Registration
 
 Transfer
 --------
-- :ref: `Transfer ownership of your project <transfer-ownership-of-a-project>`
+- :ref:`Transfer ownership of your project <transfer-ownership-of-a-project>`
 
 Translate your projects
 -----------------------
