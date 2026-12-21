@@ -26,7 +26,7 @@ These files are hosted in a Swift bucket in the Canonical ProdStack 6
 environment and served by the IS content-cache charm setup in the Canonical
 ProdStack 5 cloud.
 
-All valid https://lists.launchpad.net public mailing lists' links will redirect
+All valid ``https://lists.launchpad.net`` public mailing lists' links will redirect
 automatically to the same URL on the archive site for easy access.
 
 Troubleshooting

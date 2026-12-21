@@ -253,6 +253,7 @@ linkcheck_ignore = [
     "https://canonical-launchpad-admin-manual.readthedocs-hosted.com/",  # redirects to readthedocs.com which is rate limited
     #Uncertain Dead - May not be replaceable
     "https://requesttracker.com/request-tracker/",  #URL is rate limited
+    r"https://qastaging\.launchpad\.net*",  # QAStaging is not publicly accessible
 ]
 
 
