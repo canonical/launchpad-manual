@@ -1,0 +1,8 @@
+.p-navigation__tagged-logo .p-navigation__logo-tag {
+  padding-bottom: 0;
+  background: url("Tag-Launchpad-Orange-Digital.svg") center / 100% 100% no-repeat;
+}
+
+.p-navigation__tagged-logo .p-navigation__logo-icon {
+  display: none;
+}

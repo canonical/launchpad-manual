@@ -49,7 +49,6 @@ contributions, suggestions, fixes and constructive feedback.
 
 .. toctree::
    :hidden:
-   :maxdepth: 1
 
    User documentation <user/index>
    Developer documentation <developer/index>
