@@ -30,7 +30,7 @@ of the repository:
 
 .. code-block:: bash
 
-    git clone git+ssh://~<your-username>@git.launchpad.net/~<your-username>/launchpad
+    git clone git+ssh://<your-username>@git.launchpad.net/~<your-username>/launchpad
     cd launchpad
 
 Add the Launchpad repository as a remote
